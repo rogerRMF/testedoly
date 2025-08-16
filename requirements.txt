@@ -1,0 +1,5 @@
+streamlit==1.28.2
+pygsheets==2.0.6
+pandas==2.1.4
+plotly==5.17.0
+python-dotenv==1.0.0
